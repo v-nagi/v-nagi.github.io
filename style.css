@@ -32,3 +32,18 @@ button {
   border-radius: 6px;
   width: 100%;
 }
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  background: #27272a;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #52525b;
+}
