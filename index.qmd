@@ -2,7 +2,26 @@
 title: "URL Links of static websites"
 ---
 
-## Docments
+## こん日記
+
+- 所有デバイス
+  - PC
+    - MacBookAir Early 2014 i7 RAM8GB OS(Fedora Xfce)SSD512GB
+    - MacBookAir 2024 M3 RAM8GB (液晶パネル破損)SSD256GB
+  - Mobile
+    - IPhone SE3
+    - Nubia S2
+    - Pixel 7 (液晶パネル破損)
+
+- 契約
+  - chatgpt plus(やめるかも)
+  - Surfshark One
+  - kindle + (やめるかも)
+  - audiobook (無料体験まで使ってみる)
+  - Ymobile 2回線 (乗り換え候補)
+
+
+
 
 - [Quarto](https://quarto.org/)
 

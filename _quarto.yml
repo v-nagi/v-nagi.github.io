@@ -3,6 +3,9 @@ project:
 
 website:
   title: "link lists"
+  chapters:
+    - index.qmd
+    - shellscript.qmd
   search: true
 
 format:
