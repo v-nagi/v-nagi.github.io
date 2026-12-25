@@ -2,23 +2,107 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "個人の日記とかメモです",
+    "title": "置き場",
     "section": "",
-    "text": "25歳です．簿記１級の資格してます．Fedoraを趣味で使ってます\nいつかはプログラミングもマスターしたいです.\nよろしくおねがいします\n\nPC\n\nMacBookAir2014年i7RAM8GB FedoraXfce\nMacBookAir2024年M3RAM8GB\n\n\nQuartoを使って作成しました",
+    "text": "25歳, 簿記．Fedora Xfce\nPython, shell 学習してます\nよろしくおねがいします.\nQuarto作成",
     "crumbs": [
       "ホーム",
-      "個人の日記とかメモです"
+      "置き場"
     ]
   },
   {
     "objectID": "index.html#自己紹介",
     "href": "index.html#自己紹介",
-    "title": "個人の日記とかメモです",
+    "title": "置き場",
     "section": "",
-    "text": "25歳です．簿記１級の資格してます．Fedoraを趣味で使ってます\nいつかはプログラミングもマスターしたいです.\nよろしくおねがいします\n\nPC\n\nMacBookAir2014年i7RAM8GB FedoraXfce\nMacBookAir2024年M3RAM8GB\n\n\nQuartoを使って作成しました",
+    "text": "25歳, 簿記．Fedora Xfce\nPython, shell 学習してます\nよろしくおねがいします.\nQuarto作成",
     "crumbs": [
       "ホーム",
-      "個人の日記とかメモです"
+      "置き場"
+    ]
+  },
+  {
+    "objectID": "quarto.html",
+    "href": "quarto.html",
+    "title": "Quarto使い方",
+    "section": "",
+    "text": "quarto create project website my-site",
+    "crumbs": [
+      "ホーム",
+      "randome",
+      "Quarto使い方"
+    ]
+  },
+  {
+    "objectID": "quarto.html#表示確認",
+    "href": "quarto.html#表示確認",
+    "title": "Quarto使い方",
+    "section": "1 表示確認",
+    "text": "1 表示確認\nquarto preview\n\n1.1 公開用のファイルを作る\nquarto render\nls docs/\ndu -sh docs/\nquarto render サイト全体を変換\n\n\n\n\n\n\nヒントサイドバーに載せていないページも生成される\n\n\n\n\n\n\n初回は公開フォルダに空の docs/.nojekyll を置きGitHubPagesによるJekyll処理を無効\ntouch docs/.nojekyll\ngit add _quarto.yml index.qmd memo.qmd docs/\ngit diff --cached --stat\n\n\n1.2 初回だけ公開元を指定する\nrepsitory Settings → Pages を開くBuild and deployment 次項目で Save を押す\n\n\n\n項目\n選ぶ値\n\n\n\n\nSource\nDeploy from a branch\n\n\nBranch\nmain\n\n\nFolder\n/docs",
+    "crumbs": [
+      "ホーム",
+      "randome",
+      "Quarto使い方"
+    ]
+  },
+  {
+    "objectID": "recomend_amazons.html",
+    "href": "recomend_amazons.html",
+    "title": "link lists",
+    "section": "",
+    "text": "セール, トレーニングの効果を実感できる\namazonで見る",
+    "crumbs": [
+      "ホーム",
+      "randome",
+      "クレアチン"
+    ]
+  },
+  {
+    "objectID": "recomend_amazons.html#クレアチン",
+    "href": "recomend_amazons.html#クレアチン",
+    "title": "link lists",
+    "section": "",
+    "text": "セール, トレーニングの効果を実感できる\namazonで見る",
+    "crumbs": [
+      "ホーム",
+      "randome",
+      "クレアチン"
+    ]
+  },
+  {
+    "objectID": "recomend_amazons.html#水筒",
+    "href": "recomend_amazons.html#水筒",
+    "title": "link lists",
+    "section": "2 水筒",
+    "text": "2 水筒\nストロー型で良さそう\namazonで見る",
+    "crumbs": [
+      "ホーム",
+      "randome",
+      "クレアチン"
+    ]
+  },
+  {
+    "objectID": "recomend_amazons.html#casio-掛け時計",
+    "href": "recomend_amazons.html#casio-掛け時計",
+    "title": "link lists",
+    "section": "3 CASIO 掛け時計",
+    "text": "3 CASIO 掛け時計\n無難に掛け時計\namazonで見る",
+    "crumbs": [
+      "ホーム",
+      "randome",
+      "クレアチン"
+    ]
+  },
+  {
+    "objectID": "recomend_amazons.html#audible",
+    "href": "recomend_amazons.html#audible",
+    "title": "link lists",
+    "section": "4 audible",
+    "text": "4 audible\n無料プラン おすすめかも\namazonで見る",
+    "crumbs": [
+      "ホーム",
+      "randome",
+      "クレアチン"
     ]
   }
 ]

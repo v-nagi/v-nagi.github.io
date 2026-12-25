@@ -5,28 +5,23 @@ project:
 website:
   title: "link lists"
   search: true
-
   navbar:
     left:
       - href: index.qmd
         text: ホーム
-
   sidebar:
     style: docked
     contents:
       - index.qmd
-      
-      - section: "ShellScript"
+      - section: "randome"
         contents:
           - shellscript.qmd
-
+          - quarto.qmd
+          - recomend_amazons.qmd
   page-navigation: true
-
   page-footer:
     left: "Mypages"
-
 lang: ja
-
 format:
   html:
     theme:

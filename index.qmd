@@ -1,20 +1,17 @@
 ---
-title: "個人の日記とかメモです"
+title: "置き場"
 ---
 
 ## 自己紹介
 
-25歳です．簿記１級の資格してます．Fedoraを趣味で使ってます  
-いつかはプログラミングもマスターしたいです.\
-よろしくおねがいします
-
-- PC
-  - MacBookAir2014年i7RAM8GB FedoraXfce
-  - MacBookAir2024年M3RAM8GB
+25歳, 簿記．Fedora Xfce  
+Python, shell 学習してます\
+よろしくおねがいします.
 
 
 
 
 
-[Quartoを使って作成しました](https://quarto.org/)
+
+[Quarto作成](https://quarto.org/)
 

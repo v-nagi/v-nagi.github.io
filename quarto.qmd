@@ -1,0 +1,48 @@
+---
+title: "Quarto使い方"
+---
+
+```bash
+quarto create project website my-site
+```
+
+## 表示確認
+
+```bash
+quarto preview
+```
+
+### 公開用のファイルを作る
+
+```bash
+quarto render
+ls docs/
+du -sh docs/
+```
+
+`quarto render` サイト全体を変換
+
+::: {.callout-tip}
+## サイドバーに載せていないページも生成される
+
+:::
+
+
+初回は公開フォルダに空の `docs/.nojekyll` を置きGitHubPagesによるJekyll処理を無効
+
+```bash
+touch docs/.nojekyll
+git add _quarto.yml index.qmd memo.qmd docs/
+git diff --cached --stat
+```
+
+### 初回だけ公開元を指定する
+
+repsitory **Settings → Pages** を開く**Build and deployment** 次項目で **Save** を押す
+
+| 項目 | 選ぶ値 |
+|:---|:---|
+| Source | Deploy from a branch |
+| Branch | `main` |
+| Folder | `/docs` |
+
