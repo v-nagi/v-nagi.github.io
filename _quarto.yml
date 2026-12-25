@@ -1,12 +1,31 @@
 project:
   type: website
+  output-dir: _site
 
 website:
   title: "link lists"
-  chapters:
-    - index.qmd
-    - shellscript.qmd
   search: true
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: ホーム
+
+  sidebar:
+    style: docked
+    contents:
+      - index.qmd
+      
+      - section: "ShellScript"
+        contents:
+          - shellscript.qmd
+
+  page-navigation: true
+
+  page-footer:
+    left: "Mypages"
+
+lang: ja
 
 format:
   html:
@@ -14,8 +33,12 @@ format:
       light: cosmo
       dark: darkly
     toc: true
-    toc-title: "Categories"
-    link-external-newwindow: true
+    toc-depth: 3
+    number-sections: true
+    smooth-scroll: true
+    code-copy: true
+    fontsize: 17px
+    linestretch: 1.7
 
 
 
